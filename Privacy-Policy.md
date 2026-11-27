@@ -1,25 +1,46 @@
 # Privacy Policy for "Unit circle. Trigonometry"
 
-Effective Date: March 23, 2024
+Effective Date: November 25, 2026
 
-This privacy policy describes the practices concerning the information collected by the "Unit circle. Trigonometry" app developed by Erlan Amanatov. Please read it carefully.
+This privacy policy explains what information the "Unit circle. Trigonometry" app (the "app"), developed by Erlan Amanatov, collects and why. The app has no accounts and does not ask for any personal information.
 
-## 1. Personal Information
+## 1. Information Collected
 
-We do not collect, store, or share any personal data of the users. Our app is designed to respect your privacy.
+The app uses Google services that collect data automatically:
 
-## 2. Data Shared with Third-Party Advertisers
+- **Google Analytics for Firebase**: information about how the app's features are used, device and app information, and a random app-instance identifier.
+- **Firebase Crashlytics**: technical information about crashes and errors, device and app information, and a random installation identifier.
+- **Google AdMob**: device identifiers (including the advertising ID), approximate location, ad interactions and technical information.
 
-Although we do not collect any personal data, our app uses Google AdMob to display advertisements. Google AdMob may collect and use data for personalized and non-personalized advertising.
+## 2. How the Information Is Used
 
-## 3. No Data Storage
+- to understand how the app is used and improve it
+- to find and fix crashes
+- to show ads (personalized or non-personalized), measure them and prevent fraud
 
-Since we do not collect data, we also do not store any personal data from our users.
+## 3. Sharing
 
-## 4. User Rights
+The data is processed by Google LLC, possibly on servers outside your country. We do not sell your data and do not store it on our own servers. See:
 
-Given that we do not collect or store user data, there are no personal data rights to be exercised within the app. However, if you have concerns or questions, feel free to reach out.
+- Google Privacy Policy: https://policies.google.com/privacy
+- How Google uses data from apps that use its services: https://policies.google.com/technologies/partner-sites
 
-## 5. Contact
+## 4. Security and Retention
 
-For any questions, concerns, or clarifications regarding this privacy policy, please contact Erlan Amanatov at stalulerlan@gmail.com.
+All data is sent over encrypted connections. Analytics data is kept for 14 months and crash reports for 90 days. Data collected by AdMob is kept according to Google's policies.
+
+## 5. Your Choices and Rights
+
+You can reset or delete your advertising ID, or opt out of personalized ads, in your device settings. Analytics and crash data are linked only to random identifiers, not to your identity, and are deleted automatically after the periods above.
+
+## 6. Children
+
+The app is not directed at children under 13.
+
+## 7. Changes
+
+We may update this policy. The effective date above shows the latest version.
+
+## 8. Contact
+
+Erlan Amanatov, stalulerlan@gmail.com
